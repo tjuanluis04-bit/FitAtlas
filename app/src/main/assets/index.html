@@ -1,0 +1,19 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas Fit</title>
+<style>
+:root{--bg:#e9ecf2;--ink:#14161c;--card:#fff;--blue:#2747d6;--red:#e8333c;--yel:#f2b705}
+*{box-sizing:border-box;margin:0;font-family:sans-serif-condensed,system-ui,sans-serif}
+body{background:var(--bg);color:var(--ink);padding:16px}
+h1{font-size:30px;margin-bottom:12px}h2{font-size:24px;flex:1}h3{margin:16px 0 4px}
+input{width:100%;padding:12px;border:2px solid var(--ink);border-radius:8px;font-size:16px}
+#chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0}
+button{border:0;border-radius:20px;padding:9px 14px;background:var(--card);font-size:15px;color:var(--ink)}
+button.on{background:var(--blue);color:#fff}
+.row{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border-radius:10px;margin-bottom:8px;padding:12px}
+.row i{width:10px;height:36px;border-radius:5px;background:var(--c)}.row small{display:block;color:#5b6070}
+header{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+#stage{display:flex;gap:8px;background:var(--card);border-radius:14px;padding:6px}
+canvas{width:62%;aspect-ratio:3/4}#map{width:38%;align-self:center}
+#ctl{display:flex;gap:8px;align-items:center;margin-top:10px}#ctl input{flex:1;border:0;padding:0}
+ol{padding-left:20px;line-height:1.5}p{line-height:1.5}
+svg.i{width:20px;height:20px;fill:currentColor;vertical-align:middle}
+</style><body><main id="app"></main><script src="app.js"></script></body></html>
